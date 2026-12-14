@@ -1,0 +1,272 @@
+{
+	"$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"color": {
+			"custom": false,
+			"palette": [
+				{
+					"color": "#1A1A1A",
+					"name": "Dark",
+					"slug": "dark"
+				},
+				{
+					"color": "#F8F7F4",
+					"name": "Off-white",
+					"slug": "off-white"
+				},
+				{
+					"color": "#2A2A2A",
+					"name": "Charcoal",
+					"slug": "charcoal"
+				},
+				{
+					"color": "#CC4444",
+					"name": "Red",
+					"slug": "red"
+				},
+				{
+					"color": "#D4AF37",
+					"name": "Gold",
+					"slug": "gold"
+				},
+				{
+					"color": "#EEE9E1",
+					"name": "Sand",
+					"slug": "sand"
+				},
+				{
+					"color": "#F0EEEA",
+					"name": "Greige",
+					"slug": "greige"
+				}
+			]
+		},
+		"layout": {
+			"contentSize": "1000px",
+			"wideSize": "2000px"
+		},
+		"spacing": {
+			"units": [
+				"%",
+				"px",
+				"em",
+				"rem",
+				"vh",
+				"vw"
+			]
+		},
+		"typography": {
+			"fontFamilies": [
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Cormorant Garamond",
+							"fontStyle": "normal",
+							"fontWeight": "300",
+							"src": [
+								"file:./assets/fonts/CormorantGaramond-Light.ttf"
+							]
+						},
+						{
+							"fontFamily": "Cormorant Garamond",
+							"fontStyle": "italic",
+							"fontWeight": "300",
+							"src": [
+								"file:./assets/fonts/CormorantGaramond-LightItalic.ttf"
+							]
+						},
+						{
+							"fontFamily": "Cormorant Garamond",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"src": [
+								"file:./assets/fonts/CormorantGaramond-Regular.ttf"
+							]
+						},
+						{
+							"fontFamily": "Cormorant Garamond",
+							"fontStyle": "italic",
+							"fontWeight": "400",
+							"src": [
+								"file:./assets/fonts/CormorantGaramond-Italic.ttf"
+							]
+						},
+						{
+							"fontFamily": "Cormorant Garamond",
+							"fontStyle": "normal",
+							"fontWeight": "500",
+							"src": [
+								"file:./assets/fonts/CormorantGaramond-Medium.ttf"
+							]
+						},
+						{
+							"fontFamily": "Cormorant Garamond",
+							"fontStyle": "italic",
+							"fontWeight": "500",
+							"src": [
+								"file:./assets/fonts/CormorantGaramond-MediumItalic.ttf"
+							]
+						},
+						{
+							"fontFamily": "Cormorant Garamond",
+							"fontStyle": "normal",
+							"fontWeight": "600",
+							"src": [
+								"file:./assets/fonts/CormorantGaramond-SemiBold.ttf"
+							]
+						},
+						{
+							"fontFamily": "Cormorant Garamond",
+							"fontStyle": "italic",
+							"fontWeight": "600",
+							"src": [
+								"file:./assets/fonts/CormorantGaramond-SemiBoldItalic.ttf"
+							]
+						},
+						{
+							"fontFamily": "Cormorant Garamond",
+							"fontStyle": "normal",
+							"fontWeight": "700",
+							"src": [
+								"file:./assets/fonts/CormorantGaramond-Bold.ttf"
+							]
+						},
+						{
+							"fontFamily": "Cormorant Garamond",
+							"fontStyle": "italic",
+							"fontWeight": "700",
+							"src": [
+								"file:./assets/fonts/CormorantGaramond-BoldItalic.ttf"
+							]
+						}
+					],
+					"fontFamily": "Cormorant Garamond, Garamond, Georgia, serif",
+					"name": "Cormorant Garamond",
+					"slug": "cormorant-garamond"
+				}
+			]
+		},
+		"useRootPaddingAwareAlignments": true
+	},
+	"styles": {
+		"blocks": {
+			"core/button": {
+				":hover": {
+					"dimensions": {
+						"width": "250px"
+					}
+				}
+			},
+			"core/navigation": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--cormorant-garamond)",
+					"fontSize": "11px",
+					"fontStyle": "normal",
+        			"fontWeight": "600",
+					"letterSpacing": "0.3em",
+					"textTransform": "uppercase"
+				}
+			}
+		},
+		"color": {
+			"background": "var(--wp--preset--color--white)",
+			"text": "var(--wp--preset--color--charcoal)"
+		},
+		"elements": {
+			"button": {
+				"color": {
+					"text": "var(--wp--preset--color--offwhite)"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--cormorant-garamond)",
+					"fontSize": "12px",
+					"fontStyle": "normal",
+        			"fontWeight": "600",
+					"letterSpacing": "0.4em",
+					"textTransform": "uppercase"
+				}
+			},
+			"caption": {
+				"color": {
+					"text": "var(--wp--preset--color--charcoal)"
+				}
+			},
+			"h1": {
+				"color": {
+					"text": "var(--wp--preset--color--charcoal)"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--cormorant-garamond)",
+					"fontSize": "70px",
+					"fontStyle": "normal",
+					"fontWeight": "600",
+					"letterSpacing": "0.01em"
+				}
+			},
+			"h2": {
+				"color": {
+					"text": "var(--wp--preset--color--charcoal)"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--cormorant-garamond)",
+					"fontSize": "32px",
+					"fontStyle": "normal",
+					"fontWeight": "400",
+					"letterSpacing": "0.01em",
+					"lineHeight": "1.4"
+				}
+			},
+			"h3": {
+				"color": {
+					"text": "var(--wp--preset--color--charcoal)"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--cormorant-garamond)",
+					"fontSize": "12px",
+					"fontStyle": "normal",
+        			"fontWeight": "600",
+					"letterSpacing": "0.3em",
+					"textTransform": "uppercase"
+				}
+			},
+			"heading": {
+				"color": {
+					"text": "var(--wp--preset--color--charcoal)"
+				},
+				"typography": {
+					"fontStyle": "normal",
+					"fontWeight": "400",
+					"letterSpacing": "0px"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "var(--wp--preset--color--gold)"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--cormorant-garamond)",
+					"fontStyle": "normal",
+					"fontWeight": "600"
+				}
+			}
+		},
+		"typography": {
+			"fontSize": "15px",
+			"fontStyle": "normal",
+			"fontWeight": "400",
+			"lineHeight": "1.7"
+		}
+	},
+	"templateParts": [
+		{
+			"area": "header",
+			"name": "header"
+		},
+		{
+			"area": "footer",
+			"name": "footer"
+		}
+	]
+}

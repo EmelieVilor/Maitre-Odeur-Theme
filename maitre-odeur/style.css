@@ -1,0 +1,403 @@
+/*
+Theme Name: Maitre Odeur
+Version: 1.0.0
+Theme URI: 
+Author: Emelie Vilör
+Author URI: https://emelievilor.se/
+Description: Theme for Maître Odeur AB
+Text Domain: maitre-odeur
+*/
+
+html,
+body {
+    overflow-x: clip;
+}
+
+main {
+    margin: auto;
+}
+
+.home-content {
+    padding-left: 50px;
+    padding-right: 50px;
+    margin: auto;
+    margin-top: 8rem;
+}
+
+a {
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.wp-site-blocks {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.wp-site-blocks>main {
+    flex: 1;
+}
+
+.wp-site-blocks>header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: var(--wp--preset--color--white);
+}
+
+.wp-block-button__link {
+    min-width: 250px;
+    padding: 13px 20px;
+}
+
+.highlighted-text {
+    color: var(--wp--preset--color--gold);
+    font-style: italic;
+}
+
+.bigger-text {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.wp-block-social-links {
+    gap: 15px;
+}
+
+.header-left {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+.trp-language-item-name {
+    font-family: var(--wp--preset--font-family--cormorant-garamond) !important;
+}
+
+.trp-language-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.header-logo {
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.header-right {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 20px;
+    flex-wrap: nowrap;
+}
+
+.header-right .wp-block-navigation__container {
+    flex-wrap: nowrap;
+}
+
+.btn-outline .wp-block-navigation-item__content {
+    border: 2px solid var(--wp--preset--color--gold);
+    padding: 10px 20px;
+    border-radius: 40px;
+}
+
+.wp-block-navigation__responsive-container.is-menu-open .btn-outline .wp-block-navigation-item__content {
+    padding: 10px 20px;
+}
+
+.wp-block-site-logo {
+    transform: translateY(-8px);
+}
+
+.wp-block-cover {
+    overflow: hidden;
+}
+
+.wp-block-separator.has-background:not(.is-style-wide):not(.is-style-dots) {
+    height: 1px;
+}
+
+.header-btn {
+    backdrop-filter: blur(5px);
+    border-radius: 30px;
+}
+
+.header-btn:hover {
+    background-color: var(--wp--preset--color--gold);
+    transition: all ease-in-out 0.3s;
+}
+
+button:hover,
+.wp-block-button__link:hover {
+    background-color: var(--wp--preset--color--gold) !important;
+    transition: all ease-in-out 0.3s;
+}
+
+.stamp-container {
+    position: relative;
+    z-index: 1;
+}
+
+.MO-stamp {
+    position: absolute;
+    top: -220px;
+    right: 70px;
+    animation: spin 40s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.MO-stacked-logo {
+    position: absolute;
+    top: -150px;
+    right: 155px;
+    z-index: 2;
+    transform: rotate(20deg);
+}
+
+.MO-text {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.steps-background {
+    display: flex;
+    justify-content: center;
+    background-color: var(--wp--preset--color--greige);
+    width: 100vw;
+    min-height: 350px;
+    margin-bottom: 80px;
+}
+
+.steps-layout {
+    padding: 40px;
+    width: 85%;
+}
+
+.vertical-separator {
+    transform: rotate(90deg);
+}
+
+.prototype-columns {
+    max-width: 100%;
+}
+
+.wp-block-accordion-heading__toggle-title:hover {
+    background-color: transparent !important;
+}
+
+.footer-menu .wp-block-navigation__container {
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.full-footer-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    width: 100%;
+    padding: 0px 80px;
+}
+
+.footer-menu {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-info .wp-block-column:last-child {
+    white-space: nowrap;
+}
+
+.contact-info,
+.footer-logo {
+    margin-block-start: 0px;
+}
+
+.wp-site-blocks>footer {
+    margin-block-start: 0;
+}
+
+.wp-block-group .has-sand-background-color {
+    max-width: 200px;
+}
+
+.company-grid {
+    max-width: 1000px;
+}
+
+.company-grid .logo {
+    max-width: 250px;
+    margin: auto;
+}
+
+.page-heading {
+    position: relative;
+    padding: 35px 0px !important;
+}
+
+.page-heading::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100vw;
+    height: 100%;
+    background-color: var(--wp--preset--color--greige);
+    z-index: -1;
+}
+
+.cta-botten {
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+}
+
+@media (max-width: 1420px) {
+    .cta-botten {
+        flex-direction: column;
+        margin-left: calc(50% - 50vw);
+        margin-right: calc(50% - 50vw);
+    }
+
+    .vertical-separator {
+        transform: rotate(0deg);
+    }
+
+}
+
+@media (max-width: 1120px) {
+    .wp-block-navigation__responsive-container-open {
+        display: flex !important;
+    }
+
+    .wp-block-navigation__responsive-container:not(.is-menu-open) {
+        display: none !important;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .MO-stamp {
+        top: -180px;
+        right: -40px;
+        animation: spin-small 40s linear infinite;
+    }
+
+    .header-social {
+        display: none !important;
+    }
+
+    @keyframes spin-small {
+        from {
+            transform: rotate(0deg) scale(0.6);
+        }
+
+        to {
+            transform: rotate(360deg) scale(0.6);
+        }
+    }
+
+    .MO-stacked-logo {
+        top: -108px;
+        right: 45px;
+        transform: rotate(20deg) scale(0.6);
+    }
+
+    .MO-text {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .text-top {
+        margin-bottom: 0px;
+    }
+
+    .steps-layout>.wp-block-column:first-child {
+        margin-bottom: -160px !important;
+    }
+
+    .home-content {
+        margin-top: 5rem;
+    }
+
+    .steps-layout {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .full-footer-menu {
+        flex-direction: column;
+        gap: 40px;
+        justify-content: center;
+        align-items: center;
+        margin: auto;
+    }
+}
+
+@media (max-width: 670px) {
+
+    .H1 {
+        font-size: 48px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 400px) {
+
+    .product-grid {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+    }
+
+    .MO-stamp {
+        top: -160px;
+        right: -60px;
+    }
+
+    .MO-stacked-logo {
+        top: -88px;
+        right: 26px;
+        transform: rotate(20deg) scale(0.6);
+    }
+
+}

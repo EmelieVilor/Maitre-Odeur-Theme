@@ -1,0 +1,29 @@
+/**
+ * The following styles get applied inside the editor only.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.wp-block-create-block-filter-block {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 10px;
+	border: 1px solid #0000;
+	background-color: #ffff;
+	color: #242525;
+}
+
+.filter-item-editor{
+	border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.filter-item-editor .components-base-control {
+    margin-bottom: 8px;
+}
+
+.filter-item-editor .components-button {
+    border: 2px solid #770f0f;
+	padding: 5px 20px;
+}
